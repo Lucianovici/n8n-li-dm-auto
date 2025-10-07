@@ -1,0 +1,6 @@
+results.json
+parsed.json
+cURL-test.txt
+
+.venv/
+.env
